@@ -132,7 +132,8 @@ Windowsを主な実行環境としつつ、OS固有機能を必要としない�
 - READMEの言語は11.1に従う。`README.md`は英語を基本とし、主要な対象ユーザーが
   日本語話者であることが明確な場合は日本語にできる。補助言語版の`README_ja.md`または
   `README_en.md`は必要に応じて追加する。
-- `<repository-name>`は、Git repositoryの名前である。
+- `<repository-name>`は、Git repositoryの名前である。名前の書き方は[リポジトリ名の付け方](repository-naming.md)に従い、
+  Pythonのrepositoryでは`snake_case`にし、原則として`<python_package>`と揃える。
 - `src/`はimport対象のcodeをrepository rootから分けるための置き場であり、
   `<python_package>`は`import <python_package>`で使うPython package名である。
   repository名、配布名、CLI名と一致する必要はない。codeを`src/`直下に並べて
