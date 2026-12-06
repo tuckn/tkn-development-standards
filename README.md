@@ -16,6 +16,7 @@ README・CHANGELOG・詳細文書を、人が実装の成果と根拠を確認�
 | 日本語の文書（README・SKILL.md・CHANGELOG・規約・スライドの文）を書く | [日本語の用語の使い分け](docs/japanese-terms.md) | ソフトの呼び方（サービス・アプリ・ツール・スクリプトと、AIエージェント・CLI・パッケージ・コネクタなど隣の言葉）、作業の区切り（工程・処理）、英語の直訳（道具・段）を避けること |
 | Markdownの文書・ノートの構造を決める | [Markdown記述規約](docs/markdown-style.md) | 実装言語を問わない見出し・リスト・太字の使い分け。見出しにするかの目安と、太字の1行を見出しの代わりにしないこと。リストの入れ子のインデント（親の本文の開始桁に揃える） |
 | YAML設定・Frontmatter・文書内YAML例の作成や修正 | [YAML記述規約](docs/yaml-style.md) | 実装言語を問わない日時、引用符、型、識別子、パス、移行時の情報保持 |
+| Gitにcommitしない作業ファイル（作業の資料、レビューの文書、控え、ログ、cache）の置き場を決める | [ローカル作業ファイルの置き場](docs/local-work-files.md) | 実装言語を問わない `.local/data`・`.local/reviews`・`.local/backups`・`.local/state` の区分、フォルダ名、消すときの扱い、説明資料のHTMLの置き場 |
 | テキストファイルの作成・編集、`.gitattributes` の設定 | [改行コード・文字コード規約](docs/line-endings-and-encoding.md) | 実装言語を問わないLF・UTF-8の基本と、Windows専用の形式（BAT・CMD、PowerShell、AutoHotkey、WSH、VBA）のCRLF・文字コード |
 | 短い紹介動画を、HTMLとコードで描いて作る | [コードで描くモーショングラフィックス動画の制作ガイドライン](docs/motion-graphics-video-production.md) | 時刻だけで描く作り方、関門と確かめ方、生成AIの推論が走るところ、見た目、読む時間、書き出し、音、参照の動画の渡し方。実例1本で確かめた目安 |
 

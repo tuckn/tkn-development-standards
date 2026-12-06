@@ -84,7 +84,7 @@ Windows系のリポジトリ名は、種類を示す接頭辞で始めます。
 
 ## 6. 作業フォルダ名との関係
 
-作業ファイルの置き場（`.local/data/<datetime_work-id>/` など）の作業名は、既定でkebab-caseにします（[Python CLI開発基本方針](python-cli-development.md)の4.5）。
+作業ファイルの置き場（`.local/data/<datetime_work-id>/` など）の作業名は、既定でkebab-caseにします（[ローカル作業ファイルの置き場](local-work-files.md)の3章）。
 Pythonのリポジトリ名やWindows系のフォルダ名を作業名にそのまま使うときだけ、その書き方（snake_case・UpperCamelCase）のままにします。
 Pythonで作業するだけでは、作業名をsnake_caseにしません。
 
